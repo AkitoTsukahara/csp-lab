@@ -1,0 +1,12 @@
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/
+node_modules/
+coverage/
+*.log
+.env
+.env.*
+test-results/
+playwright-report/
